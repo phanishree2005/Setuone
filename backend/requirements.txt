@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-keycloak
+python-jose
+passlib
+bcrypt
+python-multipart
+asyncpg
